@@ -649,7 +649,7 @@ function animateNumber(element, start, end, duration, suffix) {
     });
     contactModal.addEventListener('click', e => e.stopPropagation());
     if (emailBtn) emailBtn.addEventListener('click', () => {
-        window.location.href = 'mailto:help@mrgargsir.store?subject=HEWP%20Excel%20Addins%20Support&body=Hello%20MRGARGSIR%20Team,%0D%0A%0D%0AI%20need%20help%20with...';
+        window.location.href = 'mailto:help@mrgargsir.shop?subject=HEWP%20Excel%20Addins%20Support&body=Hello%20MRGARGSIR%20Team,%0D%0A%0D%0AI%20need%20help%20with...';
     });
     if (whatsappBtn) whatsappBtn.addEventListener('click', () => {
         window.open('https://wa.me/919728532828?text=' + encodeURIComponent("Hello MRGARGSIR Team, I need help with Estimation & Billing HEWP Tool."), '_blank');

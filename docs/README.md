@@ -575,11 +575,11 @@ This ensures you are working with the latest portal data and prevents quantity m
 
 ### 🆘 Get Help:
 
-- 📧 **Email:** help@mrgargsir.store
+- 📧 **Email:** help@mrgargsir.shop
 - 📱 **WhatsApp:** +91 9728532828
 - 🌐 **Website:** [https://mrgargsir.github.io/HEWP-Excel-Addins/](https://mrgargsir.github.io/HEWP-Excel-Addins/)
  
-[https://mrgargsir.store](https://mrgargsir.store)
+[https://mrgargsir.shop](https://mrgargsir.shop)
 
 
 ### 🌍 Social Media & Community:
