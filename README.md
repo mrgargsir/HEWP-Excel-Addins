@@ -62,8 +62,9 @@ Estimation & Billing Tool is a comprehensive automation Excel toolkit designed s
 
 ![E. Tools](https://raw.githubusercontent.com/mrgargsir/HEWP-Excel-Addins/main/snaps/etools.png)
 
-**HSR Rate Date**
+**HSR Settings**
 - **Premium Date Selector** – Choose the Premium Date for HSR rates.
+- **Rate Type Selector** – Choose the Rate Type for HSR rates.
 
 **Start**
 - **Blank Format** – Make a Measurement Book with all formatting on Desktop.
