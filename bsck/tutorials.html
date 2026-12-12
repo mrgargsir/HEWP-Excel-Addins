@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
+    <script>/* apply saved theme before first paint (no dark flash) */(function(){try{var t=localStorage.getItem("hewp-theme");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="hskCY7bZCp36GD07tNlXQ6n-YgK8hw9BRBWIYHOHVQI" />
     <title>Tutorials & Installation Guide — HEWP Tool by MRGARGSIR</title>
@@ -226,10 +227,10 @@
 
         <main>
             <div class="crumb-bar"><a href="../index.html">Home</a> <span>/</span> <span>Tutorials & Setup</span></div>
-            <div class="page-hero fadeInUp">
+            <!-- <div class="page-hero fadeInUp">
                 <h2>📚 Tutorials & Setup Guide</h2>
                 <p>Everything you need to install, configure and master HEWP Tool — videos, step-by-step guide and system requirements.</p>
-            </div>
+            </div> -->
 
             <div class="page-tabs">
                 <a class="page-tab active" href="#videos">🎥 Video Tutorials</a>
@@ -376,7 +377,7 @@
                 <div
                     style="margin-top:25px;padding:15px;background:rgba(239,68,68,0.05);border:1px solid rgba(239,68,68,0.2);border-radius:10px;">
                     <strong style="color:#ef4444">⚠️ Before You Install:</strong>
-                    <ul class="small" style="margin:10px 0 0 20px;color:#d5ddea">
+                    <ul class="small" style="margin:10px 0 0 20px;color:var(--text-soft)">
                         <li>✅ Save & Close all Microsoft Excel windows</li>
                         <li>✅ Have your unique install key ready</li>
                         <li>✅ During Installation, If Windows shows security warning, click "More info" → "Run anyway"
@@ -397,7 +398,7 @@
                 <div class="comparison-item before fadeInLeft">
                     <h4 class="comparison-title">Minimum Requirements</h4>
                     <ul class="comparison-list small">
-                        <li>Windows 7 / 8 / 10 / 11</li>
+                        <li>Windows 10 / 11</li>
                         <li>Microsoft Excel 2016 or later</li>
                         <li>Google Chrome browser OR Edge</li>
                         <li>4GB RAM</li>

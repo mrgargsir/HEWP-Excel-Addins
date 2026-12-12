@@ -1,4 +1,4 @@
-# 🚀 Estimation & Billing Tool (MRGARGSIR HEWP Tool) (Excel Tool and Browser Extension) 
+# 🚀 Estimation & Billing Tool (MRGARGSIR HEWP Tool) (Excel + Portal Automation) 
 **by MRGARGSIR**
 
 <div align="center">
@@ -8,11 +8,11 @@
 [![YouTube](https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@HEWPTool)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-green?style=for-the-badge&logo=whatsapp)](https://wa.me/919728532828)
 
-**Speed up (Estimate/Bill/Variation/Consumption Preparation and Uploading on Portal) by 90%** with built-in templates, import Pdf, automation, and portal-compatible workflows.  
+**Speed up (Estimate/Bill/Variation/Consumption Preparation and Auto Uploading on Portal) by 90%** with built-in templates, import Pdf, automation and portal-compatible workflows.  
 Designed for **Engineers, JEs, Contractors, Consultants, Operators, Firms, and Department Employees**.
 
 <!-- 👆 Added version info from index.html -->
-> 🟢 **Latest Release:** HSR 2023 Amendments **(22-04-2026)** integrated • Stable Release
+> 🟢 **Latest Release:** HSR 2023 Amendments **(30-09-2026)** integrated • Stable Release
 
 </div>
 
@@ -58,26 +58,44 @@ Estimation & Billing Tool is a comprehensive automation Excel toolkit designed s
 
 
 
-### 🌐 Estimate Preparation Features (First Tab: **`E. TOOLS`**)
+### 🌐 Estimate Preparation Features (First Tab: **`E.TOOLS`**)
 
 ![E. Tools](https://raw.githubusercontent.com/mrgargsir/HEWP-Excel-Addins/main/snaps/etools.png)
 
-- **Blank Format** – Generate Blank Format for manual entry.
-- **Import Bill/Estimates Pdf to Excel** – Import Downloaded Detailed Estimates, Rough Estimates, MB Bill, Variation, Template, Tender Notice OR DNIT Pdf in Excel with Proper BOQ Formating.
-- **Multiply and Get Quantity** – Multiply dimensions (Nos. x length × breadth × depth) with advance formula.
-- **Total Quantity with intelligent Unit Converter** – It will do auto Total of one item number's quantities and put in row below, then auto convert to metric units where required and put in row below of total. Also, auto convert to steel kg if required.
-- **Auto Rate & Description Fetcher** – Automatically pull Unit, Rates, Rate Type, and Descriptions from Latest HSR 2023 (Haryana Schedule of Rates) and Amendments with all Premium Dates and insert for each item.
-- **Amount Calculator** – Compute amounts by multiplying rate × quantity. Also auto-calculates GST, contingency, and grand total with full sheet formatting. Apply the SR number to each item. Prepare Bill or Estimate in Good Format.
-- **Quantity of Materials Summary** – Generate a complete Material Consumption Summary at the bottom of the Bill/Estimate. A Detailed Material Quantity Table + Labour cost.
-- **Steel Summary Generator** – Create a Dia Wise Steel Consumption summary in Kg at the bottom of the Bill/Estimate.
-- **Abstract Item wise Summary** - Generate a complete abstract Bill or estimate summary in a new worksheet, next to the active sheet.
-- **Abstract Component wise cost Summary** - Generate a complete abstract Bill or estimate componentwise cost summary in a new worksheet, next to the active sheet.
-- **Generate DFR Form** - Make a DFR Form for any Bill or Estimate in a new worksheet, next to the active sheet.
-- **Bill Compare** - Generate a comparison of Portal Bill Data with your Excel Bill and get to know the final verdict of the comparison.
-- **Bill Variation** - Generate a Variation of the Portal Bill Data and previously executed quantity, if any, with your Excel Bill or Final Bill and get the status of the data. also it will be used to upload Variation on the HEW Portal via Web Auto Tools.
-- **Metal Weight Calculator** – Calculate Weight for any shape and any metal.
-- **Shapes Volume/Area** – Calculate Volume/area for any shape and import on selected row.
-- **Find HSR Item** – Search for any Keyword in HSR and find the details.
+**HSR Rate Date**
+- **Premium Date Selector** – Choose the Premium Date for HSR rates.
+
+**Start**
+- **Blank Format** – Make a Measurement Book with all formatting on Desktop.
+- **Import Pdf to Excel** – Import Detailed Estimate, e-MB Bill, Variation, Template or Tender Notice Pdf in Excel with auto unit conversion if required.
+
+**Single Process (selected rows only)**
+- **Quantity N×L×B×D** – Apply the formula to selected rows.
+- **Sum & Convert QTY** – Total one selected item's quantities and convert to metric if required.
+- **HSR Rate & Description** – Fill description, rate type and rate for a single selected HSR item number.
+- **Amount Single** – Apply Amount = Qty × Rate to selected rows.
+
+**Custom Steel**
+- **Custom/Steel Meters → KG** – Convert rebar running meters to KG, use any meter-to-KG factor, or enter a custom title/label.
+
+**Full Sheet – All Process At Once**
+- **Quantity N×L×B×D** – Apply the formula to all applicable rows in the worksheet.
+- **Sum & Convert QTY** – Total every item's quantity and convert to metric if required.
+- **HSR Rate & Description** – Fill description, rate type and rate for every HSR item number.
+- **Amount & Total** – Apply Amount = Qty × Rate, add the sum row at the bottom and format the sheet.
+
+**Consumption**
+- **Detailed Material-QTY** – Detailed material quantity summary in a new worksheet.
+- **Material Quantity** – Consumption summary of materials at the bottom of the same worksheet.
+
+**Analysis/Variation**
+- **Bill/Est. Compare** – Compare any Estimate/Bill with Portal Summary in a new worksheet and get the differences.
+- **Variation Table** – Generate a Variation Table between your Estimate/Bill and Portal Summary in a new worksheet.
+
+**Calculators & HSR Book**
+- **Metal Weight** – Weight for various metal shapes and materials.
+- **Shape Area Volume** – Calculate and insert shape volume/area.
+- **Search in HSR** – Search any keyword and get item number, description, rate type and rate.
 
 ---
 
@@ -86,20 +104,38 @@ Estimation & Billing Tool is a comprehensive automation Excel toolkit designed s
 
 ![Templates](https://raw.githubusercontent.com/mrgargsir/HEWP-Excel-Addins/main/snaps/templates.png)
 
-- **Sample Format** – Generate Sample Format with all methods and keywords prefilled data.
-- **Server Templates** – Access pre-built templates
-- **My Templates** – Manage your custom templates
-- **Add Template** – Create new templates
-- **Edit Template** – Modify existing templates
-- **Delete Templates** – Remove unwanted templates
-- **Server Drawings** – Access pre-built Drawings
-- **My Drawings** – Manage your custom Drawings
-- **Add Drawings** – Add new Drawings
-- **Delete Drawings** – Remove unwanted Drawings
-- **Server Color Schemes** - Get color schemes.
+**Extra**
+- **Prefilled Sample** – Open a prefilled Measurement Book with all formatting and data methods, saved on Desktop.
+
+**Summary**
+- **Steel Summary** – Dia-wise steel weight summary below the bill/estimate.
+
+**Abstract Table**
+- **Item Wise** – Abstract summary of the current Estimate/Bill in a new worksheet.
+- **Comp. Wise** – Component-wise abstract summary in a new worksheet.
+
+**Other Formats**
+- **Generate DFR Form** – DFR Form for the current estimate/bill.
+- **Aba Jba Format** – Perform Aba Jba operation.
+- **Earthwork Volume** – Generate earthwork volume.
+
+**Templates**
+- **Server Templates** – Download templates grouped by district from the cloud server.
+- **Add Template** – Save the active worksheet as a template and contribute for all.
+- **Open My Templates Folder** – Open your private templates folder.
+
+**Drawings**
+- **Server Drawings** – Download drawings grouped by district from the cloud server.
+- **Add Drawing** – Save a drawing to your collection and contribute for all.
+- **Open My Drawings Folder** – Open your private drawings folder.
+
+**Color Schemes**
+- **Server Color Schemes** – Download color schemes grouped by category.
+- **Add Color Scheme** – Save a color scheme and contribute for all.
+
 ---
 
-### 🌐 Web Automation Features (Third Tab: **`HEWP WebAuto`**)
+### 🌐 Web Automation Features (Third Tab: **`HEWP Auto`**)
 
 ![HEWP Web Auto](https://raw.githubusercontent.com/mrgargsir/HEWP-Excel-Addins/main/snaps/webtoolsest.png)
 ![HEWP Web Auto](https://raw.githubusercontent.com/mrgargsir/HEWP-Excel-Addins/main/snaps/webtoolsbill.png)
@@ -110,48 +146,67 @@ Estimation & Billing Tool is a comprehensive automation Excel toolkit designed s
 
 **📤 With One-Click ease** 
 
-0. **Work Type** - Select any Work Estimate, E-Mb, Template , Variation Upload Type.
-1. **Login to HEWP Portal** – Securely Filled saved credentials and Keep Login details for future fast fillup. Login data is completely saved in your hard drive Excel file. You can verify it anytime.
-2. **Close Chrome & Clean Resources** – Closes browser sessions and frees memory.
-3. **Stop Upload** – Stop any long upload in middle.
-4. **Download e-MB Bill Data** – Download complete bill data from the HEWP portal in Excel Format from HEWP, including a summary sheet.
-5. **Delete any Portal Data** – Remove all previously filled bill data items in one click on the HEWP portal.
-6. **Add components** – Automatically Add all components from The Whole workbook in Estimate in the HEWP Portal.
-7. **Auto Upload all components** – Automatically upload all components from The Whole workbook in the HEWP Portal.
-8. **Auto Upload single component** – Automatically upload single component in the HEWP Portal.
-9. **Auto Upload single item** – Automatically upload one item at a time in the HEWP Portal.
-10. **Auto Upload Variation from Table** - Automatically upload Full Variation (Add item, Increase Quantity, Remove item, Decrease quantity) to HEW Portal.
-11. **Auto Upload Variation in Detail and Advance** - Automatically upload Full Variation (Add item, Remove item) to HEW Portal with Advance Options.
-12. **Copy Data to HEWP Templates** – Automatically convert unit to Meter if required and transfer data into the HEWP Excel template.
-13. **HSR Item Number Selector** – Select HSR item number and Rate Type on the HEWP Portal for filling and uploading data.
-14. **Upload Template to Portal** – Upload your pre-filled template directly to the HEWP Portal.
-15. **PDF** – it will make a PDF of selected cells, attach and Upload With Manual Entry.
-16. **Direct Data Entry** – Skip the template; Enter data directly into the hewp portal Table.
+**Setup**
+- **Work Type** – Choose Estimate, e-MB Bill, Template or Variation.
+- **Variation Type** – Choose Auto Table, Full HSR or Within Variation.
+
+**Chrome/Edge**
+- **Login HEWP Portal** – Log in using saved credentials (stored locally in your Excel file).
+- **Refresh Session** – Refresh the current HEWP session.
+- **Close Browser** – Force-close any running Chrome/Edge automation session.
+- **Stop Upload** – Stop any running upload.
+
+**Utilities**
+- **Delete e-MB Qty / Est Qty / Temp Qty / Var Qty** – Remove entries for a single item/component or all items from the portal (e-MB, Estimates, Templates, Variations).
+- **Download e-MB Bill** – Download entered bill data from the portal in Excel format.
+- **Add Components** – Fetch components from the sheet and add them directly to the portal.
+
+**Full Auto Upload**
+- **Upload all Comp.** – Convert (if chosen), copy, set all items and upload all components (e-MB / Estimate).
+- **Upload single Comp.** – Same for a single component (e-MB / Estimate / Variation).
+- **Upload Full Template** – Upload the full template.
+- **Upload Full Variation** – Run from the summary bill match sheet to upload the variation.
+
+**Semi Uploader (single item)** – Select the HSR item number first, then use **Q / L / LB / LBD / Steel** for e-MB, Estimate, Template and Variation.
+
+**Copy To Templates** – Convert and copy data to the Q / L / LB / LBD Excel templates.
+
+**Set HSR Item**
+- **Set ITEM No.** – e-MB billing.
+- **SetITEM + RateType** – Estimates and Templates.
+- **SetITEM (Full HSR) / (Within)** – Variations.
+
+**Manual Uploader** – Upload **Q / L / LB / LBD** templates, **Pdf** of the current selection, or selected data via **Manual Data Feeder**.
 
 ---
 
 
-### 🌐 Estimate Preparation Features (4th Tab: **`Extra TOOLS`**)
+### 🌐 Estimate Preparation Features (4th Tab: **`Extra`**)
 
 ![Extra Tools](https://raw.githubusercontent.com/mrgargsir/HEWP-Excel-Addins/main/snaps/extra.png)
 
-1. **Refresh Sheet** – Instantly refresh the Excel in case Excel becomes unresponsive sometimes.
-2. **Inch ⇄ Feet** – Convert units in all Selected Cells with one click.
-3. **Feet ⇄ Meter Converter** – Convert  imperial to metric units in all Selected Cells with one click.
-4. **Meter ⇄ Feet Converter** – Convert  metric to imperial units in all selected cells with one click.
-5. **Meter ⇄ Kg Converter** – Convert  meters to kilograms for all selected cells with one click. It's for Manual Comparison if you want sometimes.
-6. **Toggle Sign** – Instantly switch selected values between positive and negative. Useable When You want Deduction Data.
-7. **Formulas To Constant(Value)** – Convert formulas to static values in all selected cells.
-8. **Insert Row** – Insert any number of Entire rows at the selected cell with ease.
-9. **Copy Current Worksheet** – Create duplicates of the active worksheet next to the Original Worksheet and Auto Select the Duplicate sheet quickly.
-10. **Aba Jba Format** – A Different Boq Format.
-11. **Earth Volume Table** – Make Blank Table and Calculate Earthwork Volume for any shape.
-12. **Steel Weight Calculator** – Manually convert running meters, Rebar Length to kilograms based on entered diameter and put this value below the selected total row cell.
-13. **Append Prefix/Suffix** – Add a prefix or suffix to all selected cells in one click.
-14. **Auto Round Off** – Dynamically apply the round-off formula to each selected cell. Existing Round off auto-update on apply.
-15. **HSR 2023/2021** - Open the HSR 2023 and 2021 PDF in your system.
-16. **Unit Transformation** - Set and Convert whole bill/Estimate's unit system.
-17. **Create Portal Summary** - Create Portal Summary, which will be used for Bill Compare/ Variations.
+1. **Refresh** – Refresh formulas, formatting and clear temp artifacts in the sheet.
+2. **Inch To Feet** – Divide by 12 in selected cells.
+3. **MM To Feet** – Divide by 304.8 in selected cells.
+4. **Feet To Meter** – Multiply by 0.3048 in selected cells.
+5. **Meter To Feet** – Divide by 0.3048 in selected cells.
+6. **Units Change** – Convert the whole bill/estimate between imperial and metric.
+7. **Round Off** – Wrap cells in a Round Off formula with chosen decimals.
+8. **Toggle Cell Signs** – Switch selected values between positive and negative.
+9. **Convert To Value** – Convert formulas to static values.
+10. **Insert Rows** – Insert any number of rows at the selected location.
+11. **Copy Sheet** – Make any number of copies of the active worksheet.
+12. **Append Text** – Add a prefix/suffix to selected cells.
+13. **Extract Text** – Extract text between a prefix and suffix into column B.
+14. **Clear Rows** – Clear rows containing a keyword in a chosen column.
+15. **Merge Columns** – Merge several columns into one.
+16. **Move Qty to Length** – Move quantity into Length where Nos, L, B and D are blank.
+17. **Copy Cells** – Copy/move formulas or values exactly, with references unchanged.
+18. **Average Columns** – Create an averaging format with as many number columns as you choose.
+19. **Fast Length To Kg** – Convert rebar running meter/feet to KG, or use any meter-to-KG factor.
+20. **HSR Documents** – Open HSR 2021, HSR 2023 and Last Amendment PDFs.
+21. **Create Portal Summary** – Needed for Bill Compare and Variations.
+22. **Open Templates** – Open the QTY, Length, L.B. and L.B.D. Excel templates.
 
 ---
 
@@ -160,22 +215,31 @@ Estimation & Billing Tool is a comprehensive automation Excel toolkit designed s
 
 ![Tool Help](https://raw.githubusercontent.com/mrgargsir/HEWP-Excel-Addins/main/snaps/help.png)
 
-0. **Windows Fixer Utility** - A single-script Windows debloat, privacy, and tweak tool with a GUI checkbox menu — run one command, pick what you want, done.
-1. **Feedback** – Quickly provide feedback, suggestions, bug reports, feature requests, enquiries, all in one under a single function.
-2. **Check for Updates** - Check for installer updates from this.
-3. **Request** - Ask for new features.
-4. **Install RemoteSupport App** - for Remote Support, install listed software.
-5. **Install Metal Weight Calculator** - from Microsoft Store, install app.
-6. **Join WhatsApp Group** - Join the MRGARGSIR Tools community for all official updates on WhatsApp.
-7. **Say Hi on Whatsapp** - Direct Message us on WhatsApp.
-8. **YouTube Videos** - Watch Tutorial Videos on Official YouTube Channel [@HEWPTool](https://www.youtube.com/@HEWPTool)
-9. **Share Referral Code** - Share this tool with your friends and coworkers and get Benefits.
-10. **Buy License** - Buy License from website.
-11. **Get Trial** - Raise a request to get a Free Trial License.
-12. **Update Material Rate/Gst** - Update Material Rates and Gst from your Consumption table.
-13. **Material Rate Editor** - Update Material Rates from all Material Tables.
-14. **Reset Templates** - If Web Auto uploading Templates have any error then reset them with one click. But it will never happen.
-15. **Reset Rates** - Reset Rates if you have done something wrong.
+**Technical Support**
+2. **Debloat** – Fix Windows: remove bloat, optimize performance, update apps, disable unnecessary services.
+3. **Feedback** – Bugs, suggestions, feature requests, trial, purchase requests and enquiries.
+4. **Updates** – Manually check for updates and announcements.
+5. **Request** – Ask for new features.
+
+**Other Products**
+6. **Ultra Viewer** – Remote support.
+7. **Chrome Extension / Edge Extension** – Open the extension page for one-click install.
+
+**Social Links**
+8. **WhatsApp Group**, **Say Hello to Dev**, **YouTube Videos** ([@HEWPTool](https://www.youtube.com/@HEWPTool)).
+
+**Dive In**
+9. **Referral Code** – Share and earn extended license validity.
+10. **Buy License** and **Get Free Trial** (new users only).
+
+**Edit Materials Database**
+11. **Update Selected** – Change Rate/GST of materials for your district.
+12. **Update in Editor** – Edit the full database by district and submit changes to local and server.
+
+**Others**
+13. **Show Logs** – Toggle the process logger pane.
+14. **Reset Templates** – Fix errors in existing templates.
+15. **Reset Rates** – Reset custom rates from the Material Rates table.
 
 ---
 
@@ -188,9 +252,9 @@ Estimation & Billing Tool is a comprehensive automation Excel toolkit designed s
 2. **Browser** - Choose your browser for Web Automation (Chrome or Microsoft Edge).
 3. **Upload Type** - Direct, Template or Smart mode.
 4. **Steel Method** - Pdf, Detailed or Concise.
-5. **UI Customization** - Many Advance settings.
+5. **More Settings** - Many UI Customization and Advance settings.
 6. **Auto Update** - Turn on or off auto install updates.
-7. **User Info** - See your Filed Detail as Name, District, Mobile Number.
+7. **User Details** - See your Filed Detail as Name, District, Mobile Number.
 8. **Activate Licence** - New users can activate their licence from this.
 9. **License info** - Check your active Licence Info.
 10. **Reverify Licence** - if the licence does not sync with the server Auto then use this feature to sync in real time.
@@ -202,48 +266,39 @@ Estimation & Billing Tool is a comprehensive automation Excel toolkit designed s
 
 ---
    
+## Optional Free Aux Utilities: 
 
-
-# 2. **MRGARGSIR HEW Portal Edge Extension (Free Aux Utility)**  
+# 1. **MRGARGSIR HEW Portal Chrome/Edge Extension (Optional Free Aux Utility)**  
 📌 **Developer:** **MRGARGSIR**  
 
-## **🔧 Main Features of ChromeExtension**  
+- **Smart Tender & Dropdown Search** – Enhanced search for long portal dropdowns.
+- **Toggle All Checkbox** – Select/deselect all checkboxes at once.
+- **Tab Open & Enter Button Fix** – Enter no longer clears the HEWP form.
+- **Important Bookmarks** – Ready-made advanced bookmarks.
+[**📌 Click Here to Install HEW Portal Extension**](https://mrgargsir.github.io/HEWP-Excel-Addins/tool/extension-chrome.html)
 
-**🔗 Added Important Bookmarks** – Added Some Advanced Bookmarks.
-**🔍 Smart Dropdown Search** – Enhanced dropdown search for all.
-**☑️ Toggle All Checkbox.**  – Select/deselect all check boxes at once
-**🎯 Enter Button Fixes** (Pressing the Enter button will not clear the form on the HEWP portal anymore)  
-[**📌 Click Here to Install HEW Portal Edge Extension**](https://microsoftedge.microsoft.com/addons/detail/hewp-extension-tool-%E2%80%93-thi/gahgpjihjlnfaepifeipedfdnnfhlghn)
 
-#3. **Whatsapp sender (Free Aux Utility)**
-🚀 **A small independent automation extension**  
-
-**🆕 Volume Increase** (Volume increase features when low volume media is a problem)  
-**✅ Dark Mode** (Enable Dark mode on all websites)
-**💬 Whatsapp Message sender** (Auto send message to multiple numbers)
-[**📌 Click Here to Install Whatsapp sender**](https://microsoftedge.microsoft.com/addons/detail/whatsapp-sender-volume-/mmkcjfjpehdhophifkglodamfhlcnmnp)
-
-#4. **Web Automation Macro (Free Aux Utility)**
+# 2. **Web Automation Macro (Optional Free Aux Utility)**
 🚀 **A small independent automation extension**  
 
 **🆕 Record Steps** (Record steps and save as workflow)  
 **✅ Edit mode** (Edit recorded steps and add new steps)
 **🔄️ Reload Support** (No matter how many times you reload, the automation will continue from where it left off)
-[**📌 Click Here to Install Web Automation Macro**](https://microsoftedge.microsoft.com/addons/detail/mrgargsir-web-automation-/emippldddpcoafddcnmnahcmmgjillpa)
+[**📌 Click Here to Install Web Automation Macro**](https://microsoftedge.microsoft.com/addons/detail/emippldddpcoafddcnmnahcmmgjillpa)
 
 ---
 
 ## 💻 System Requirements
 
 ### Minimum Requirements:
-- 🖥️ Windows 7 / 8 / 10 / 11
+- 🖥️ Windows 10 / 11
 - 📊 Microsoft Excel 2016 or later
 - 🌐 Google Chrome browser OR Microsoft Edge
 - 💾 4GB RAM
 - 📁 500MB free disk space
 
 ### Recommended:
-- 🖥️ Windows 10 / 11
+- 🖥️ Windows 11
 - 📊 Microsoft Excel 2019 / 365
 - 🌐 Latest Chrome/Edge browser
 - 💾 8GB RAM
@@ -333,7 +388,7 @@ Upload Final Bill (e-MB)
 
 You can prepare an estimate using any of the following:
 
-- Previous Estimate Template
+- Old Estimate Template
 - Estimate PDF
 - Bill (MB) PDF downloaded from the portal
 
@@ -602,6 +657,18 @@ This ensures you are working with the latest portal data and prevents quantity m
 - 🐦 **X (Twitter):** [https://x.com/HEWPTool](https://x.com/HEWPTool)
 - 💬 **WhatsApp Group:** [Join Community](https://chat.whatsapp.com/DEXKInfvpBd9cLwyaoq0sd)
 - 📢 **WhatsApp Channel:** [Follow Updates](https://whatsapp.com/channel/0029VbBYrvx47XeIXLM2PU3u)
+
+---
+
+## ❓ FAQ
+
+- **Free trial?** 7-day free trial with full access. Buying without the trial gives 30 bonus days.
+- **Referral?** Both you and your referrer get extended license validity.
+- **Multiple computers?** One license is needed per computer.
+- **Excel versions?** 2016, 2019, 2021 and Office 365 (32-bit and 64-bit).
+- **Browsers?** Web Automation works on Chrome and Edge only.
+- **Installation errors?** Try the Offline installer, then contact support.
+- **Uninstall?** Windows Settings → Apps → remove all 3 apps starting with "HEWP". Remove the extension separately from the browser.
 
 ---
 

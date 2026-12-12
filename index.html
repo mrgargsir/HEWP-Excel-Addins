@@ -1,10 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <script>/* apply saved theme before first paint (no dark flash) */(function(){try{var t=localStorage.getItem("hewp-theme");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+    <script>/* apply saved theme before first paint (no dark flash) */(function () { try { var t = localStorage.getItem("hewp-theme"); if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"; document.documentElement.setAttribute("data-theme", t) } catch (e) { } })();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="hskCY7bZCp36GD07tNlXQ6n-YgK8hw9BRBWIYHOHVQI" />
     <title>Estimation & Billing HEWP Tool by MRGARGSIR (BOQ Tool)</title>
@@ -66,7 +65,10 @@
     "Metal Weight Calculator",
     "Material Consumption",
     "Auto Upload",
-    "Auto Convert"
+    "Auto Convert",
+    "Import PDF to Excel",
+    "DFR Form",
+    "Add Components to Portal Estimate"
   ],
   "screenshot": "https://mrgargsir.github.io/HEWP-Excel-Addins/tool/images/favicon-64x64.png"
 }
@@ -361,8 +363,10 @@
                         to HEWP with MRGARGSIR HEWP Tool</h2>
                     <p class="lead">This tool will Prepare new Estimates or Import Pdf Estimates from Portal to Excel,
                         Prepare Variation,
-                        Prepare Material Consumption, Prepare Boq, Prepare MB, DFR, District wise Materials Rates, one-click
-                        HEW Portal uploader – designed for Engineers, JEs, Contractors, Consultants, Operators, and Firms
+                        Prepare Material Consumption, Prepare Boq, Prepare MB, DFR, District wise Materials Rates,
+                        one-click
+                        HEW Portal uploader – designed for Engineers, JEs, Contractors, Consultants, Operators, and
+                        Firms
                         working on Haryana Engineering Works Portal.</p>
 
                     <div class="ctas">
@@ -441,7 +445,8 @@
 
                     <aside class="card-hero float-anim" aria-hidden style="margin-bottom: 25px;">
                         <h3 style="margin:0 0 8px">Quick snapshot</h3>
-                        <p class="small">Preloaded MB Templates, Import Pdf Templates, Estimates, MB, Variation, Tender Notice from
+                        <p class="small">Preloaded MB Templates, Import Pdf Templates, Estimates, MB, Variation, Tender
+                            Notice from
                             Portal to
                             Excel, HSR Rate fetcher, DFR, Material Quantity Finder, District
                             wise Materials Rates, Auto Variation, unit
@@ -495,7 +500,7 @@
                         <h4>Get Quantity</h4>
                     </div>
                     <div class="feature tool fadeInUp"><i class="fas fa-trash-alt" style="color:#64748b"></i>
-                        <h4>Delete Bill Data in Portal</h4>
+                        <h4>Delete e-MB &amp; Variation Data in Portal</h4>
                     </div>
                     <div class="feature tool fadeInUp"><i class="fas fa-rupee" style="color:#0ea5e9"></i>
                         <h4>Update Materials Rates</h4>
@@ -545,7 +550,17 @@
                     <div class="feature tool fadeInUp"><i class="fas fa-industry" style="color:#ec4899"></i>
                         <h4>DFR FORM</h4>
                     </div>
-                    <div class="feature tool fadeInUp"><i class="fas fa-ruler-combined" style="color:var(--orange-text)"></i>
+                    <div class="feature tool fadeInUp"><i class="fas fa-plus-square" style="color:#14b8a6"></i>
+                        <h4>Add Components to Portal Estimate</h4>
+                    </div>
+                    <div class="feature tool fadeInUp"><i class="fas fa-mountain" style="color:#f59e0b"></i>
+                        <h4>A New Format for Pdf</h4>
+                    </div>
+                    <div class="feature tool fadeInUp"><i class="fas fa-columns" style="color:#8b5cf6"></i>
+                        <h4>Extract, Merge, Average &amp; Copy Cells Helpers</h4>
+                    </div>
+                    <div class="feature tool fadeInUp"><i class="fas fa-ruler-combined"
+                            style="color:var(--orange-text)"></i>
                         <h4>Many small features</h4>
                     </div>
 
@@ -554,50 +569,64 @@
             <section id="how" class="two-col" style="margin-bottom: 1px;">
                 <div class="panel fadeInLeft">
                     <h3 style="margin-top: 1px;">All features Name</h3>
-                    <p class="small">Below are the grouped features available in the Excel ribbon tabs: <strong>Auto E.
-                            TOOLS</strong> and <strong>HEWP Auto</strong>.</p>
+                    <p class="small">Below are the grouped features available in the Excel ribbon tabs:
+                        <strong>E.TOOLS</strong>, <strong>Library</strong>, <strong>HEWP Auto</strong>,
+                        <strong>Extra</strong>, <strong>Tool Help</strong> and <strong>Tool Setting</strong>.
+                    </p>
 
                     <div class="accordion">
                         <div class="item">
-                            <button type="button">Auto E. Tool Tab - Complete Breakdown <i
+                            <button type="button">E. Tool Tab - Complete Breakdown <i
                                     class="fas fa-chevron-down"></i></button>
                             <p class="small">
                                 <strong>Powerful Utilities:</strong><br>
-                                1. Blank Format 2. Import Bill / Estimate / Template / Variation or Tender notice
-                                3. Multiply and Get Quantity 4. Total Quantity with Unit Converter<br> 
-                                • 5. Auto Rate & Description Fetcher 6. Amount Calculator<br> 
-                                7. Material Quantity Generator • 8. Steel Summary Generator<br>
-                                • 9. Abstract itemwise • 10. Abstract Component wise<br>
-                                11. DFR Form   • 12. Bill Comparison<br>
-                                13. Variation Statement Generator 14. Metal Weight Calculator<br> 
-                                • 15. Shape Volume/Area Calculator • 16. Find HSR Item 
+                                <strong>Start:</strong> 1. Blank Format • 2. Import Bill / Estimate / Variation / Tender
+                                notice PDF to Excel (auto unit conversion) • HSR Rate Date selector<br>
+                                <strong>Single Process (selected rows):</strong> 3. Quantity N×L×B×D • 4. Sum &amp;
+                                Convert QTY • 5. HSR Rate &amp; Description • 6. Amount Single<br>
+                                <strong>Custom Steel:</strong> 7. Custom/Steel Meters → KG (rebar running meter to KG,
+                                any meter-to-KG factor, custom label)<br>
+                                <strong>Full Sheet – All Process At Once:</strong> 8. Quantity N×L×B×D • 9. Sum &amp;
+                                Convert QTY • 10. HSR Rate &amp; Description • 11. Amount &amp; Total<br>
+                                <strong>Consumption:</strong> 12. Detailed Material-QTY (new sheet) • 13. Material
+                                Quantity (summary below sheet)<br>
+                                <strong>Analysis/Variation:</strong> 14. Bill/Est. Compare • 15. Variation Table<br>
+                                <strong>Calculators &amp; HSR Book:</strong> 16. Metal Weight Calculator • 17. Shape
+                                Area/Volume Calculator • 18. Search in HSR (Find HSR Item)
                             </p>
                         </div>
 
                         <div class="item">
-                            <button type="button">Template Tab <i class="fas fa-chevron-down"></i></button>
+                            <button type="button">Library Tab – Templates, Drawings &amp; Color Schemes <i
+                                    class="fas fa-chevron-down"></i></button>
                             <p class="small">
-                                1. Web Templates • 2. My Templates • 3. Edit Template<br>
-                                4. Delete Template. • 5. Add Templates 6. Web Drawings 7. My Drawings 8. Delete
-                                Drawings 9. Add Drawings
+                                <strong>Extra:</strong> 1. Prefilled Sample<br>
+                                <strong>Summary:</strong> 2. Steel Summary (Dia wise) • 3. Abstract Table – Item Wise •
+                                4. Abstract Table – Component Wise<br>
+                                <strong>Other Formats:</strong> 5. Generate DFR Form • 6. Aba Jba Format • 7. Earthwork
+                                Volume<br>
+                                <strong>Cloud Library:</strong> 8. Server Templates (district wise) • 9. Add Template •
+                                10. Server Drawings (district wise) • 11. Add Drawing • 12. Server Color Schemes
+                                (category wise) • 13. Add Color Scheme
                             </p>
                         </div>
 
                         <div class="item">
                             <button type="button">HEWP Auto – Portal integration <i
                                     class="fas fa-chevron-down"></i></button>
-                            <p class="small">1. Open HEWP, 2. Close Portal Session, 3. Stop Auto Upload, 4.
-                                e-MB Downloader in Excel from Portal,
-                                5. Delete e-MB/Estimate/Template/Variation data, 6. Auto upload full e-MB, 6. Upload Full Estimate 7. Upload Full Variation.</p>
-                        </div>
-
-                        <div class="item">
-                            <button type="button">HEWP Manual – Portal integration <i
-                                    class="fas fa-chevron-down"></i></button>
-                            <p class="small">1. Copy Data to Template (Smart unit conversions
-                                applied), 2. Item Number Selector, 3. PDF generator & upload, 4. Upload Template to
-                                portal, 5. Direct
-                                data entry, 6. Semi auto upload e-MB 7. Semi auto upload Estimate</p>
+                            <p class="small">
+                                <strong>Setup:</strong> 1. Work Type selector (Estimate / e-MB Bill / Template /
+                                Variation) • 2. Variation Type selector (Auto Table / Full HSR / Within Variation)<br>
+                                <strong>Chrome/Edge:</strong> 3. Login HEWP Portal • 4. Refresh Session • 5. Close
+                                Browser • 6. Stop Upload<br>
+                                <strong>Utilities:</strong> 7. Download e-MB Bill to Excel • 8. Delete e-MB / Estimate /
+                                Template / Variation Qty • 9. Add Components to Estimate<br>
+                                <strong>Full Auto Upload:</strong> 10. Upload all Components (e-MB / Estimate) • 11.
+                                Upload single Component (e-MB / Estimate / Variation) • 12. Upload Full Template • 13.
+                                Upload Full Variation<br>
+                                <strong>Semi Auto (single item):</strong> 14. Q / L / LB / LBD / Steel uploaders for
+                                e-MB, Estimate, Template and Variation
+                            </p>
                         </div>
 
                         <div class="item">
@@ -605,25 +634,33 @@
                                     class="fas fa-chevron-down"></i></button>
                             <p class="small">
                                 <strong>Powerful Utilities:</strong><br>
-                                1. Jump to any Sheet • 2. Refresh Sheet • 3. Insert Row • 4. Copy Worksheet<br>
-                                5. Feet ⇄ Meter Converter • 6. Meter ⇄ Feet Converter • 7. Meter ⇄ Kg Converter<br>
-                                8. Toggle Sign • 9. Formulas To Constant • 10. Steel Weight Calculator • 11. Auto Round
-                                Off<br>
-                                12. Add Prefix or suffix • 13. HSR PDFs • 14. Whole BOQ unit Transformation<br>
-                                15. Portal summary for comparison 16. Aba jba Formate 17. Earth Work Volume Table<br>
+                                1. Refresh Sheet • 2. Insert Rows • 3. Copy Sheet (any number of copies)<br>
+                                4. Unit Converters: Inch → Feet • MM → Feet • Feet ⇄ Meter • 5. Units Change (whole BOQ
+                                imperial ⇄ metric)<br>
+                                6. Toggle Cell Signs • 7. Convert To Value • 8. Append Prefix/Suffix • 9. Round Off<br>
+                                <strong>Manual Helping Features:</strong> 10. Extract Text • 11. Clear Rows • 12. Merge
+                                Columns • 13. Move Qty to Length • 14. Copy Cells (exact formula/value) • 15. Average
+                                Columns<br>
+                                16. Fast Length To Kg (Matching Tools) • 17. HSR PDFs: HSR 2021, HSR 2023, Last
+                                Amendment
                             </p>
                         </div>
 
                         <div class="item">
                             <button type="button">Tool Help and Settings <i class="fas fa-chevron-down"></i></button>
                             <p class="small">
-                                <strong>Powerful Utilities:</strong><br>
-                                1. <a href="https://raw.githubusercontent.com/mrgargsir/winsetup/main/setup.ps1"
-                                    target="_blank" rel="noopener noreferrer">Fix windows utility</a> • 2. Feedback • 3.
-                                Check for updates • 4. Update Material Rates • 5. Set unit system<br>
-                                6. Set Browser • 7. Set Upload Settings • 8. Set Steel Method • 9. UI Settings<br>
-                                • 10. Auto Update • 11. Reset Templates • 12. Reset Rates<br>
-                                13. Check Tool info <br>
+                                <strong>Tool Help:</strong> 1. Technical Support – Feedback / Request, Check for
+                                Updates, <a href="https://raw.githubusercontent.com/mrgargsir/winsetup/main/setup.ps1"
+                                    target="_blank" rel="noopener noreferrer">Fix windows utility (Debloat)</a> • 2.
+                                Ultra Viewer (remote help) • 3. Chrome &amp; Edge Extensions • 4. WhatsApp Group, Say
+                                Hello &amp; YouTube Videos • 5. Referral Code, Buy License &amp; Free Trial<br>
+                                <strong>Materials Database:</strong> 6. Update Selected rates • 7. Update in Editor
+                                (district wise) • 8. Show Logs • 9. Reset Templates • 10. Reset Rates<br>
+                                <strong>Tool Setting:</strong> 11. Unit System (Metric / Imperial) • 12. Browser (Chrome
+                                / Edge) • 13. Upload Type (Template / Direct / Smart) • 14. Steel Method (PDF / Detailed
+                                / Concise) • 15. More (Advance) Settings • 16. User Detail<br>
+                                <strong>License &amp; Info:</strong> 17. Activate / View / Re-verify / Change License •
+                                18. Add-in Information &amp; Learn about Tool • 19. Remove Tool (Uninstaller)
                             </p>
                         </div>
 
@@ -690,7 +727,11 @@
                                 <h4>Calculators</h4>
                                 <p class="small">Metal weight, volume and other calculations at your fingertips.</p>
                             </div>
-
+                            <div class="slide">
+                                <h4>Portal Utilities</h4>
+                                <p class="small">Add components, delete e-MB / Estimate / Template / Variation
+                                    quantities and upload single or all components straight from Excel.</p>
+                            </div>
                             <div class="slide">
                                 <h4>Error Prevention</h4>
                                 <p class="small">Minimize data entry errors with intelligent data arrangement and
@@ -807,7 +848,8 @@
                                 features. After the
                                 trial period, premium features require a license. The Chrome/Edge extension
                                 remains
-                                free. When you purchase any plan without claiming 7 days free trial, you will get 30 days bonus with your purchased plan.</p>
+                                free. When you purchase any plan without claiming 7 days free trial, you will get 30
+                                days bonus with your purchased plan.</p>
                         </div>
                     </div>
 
